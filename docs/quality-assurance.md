@@ -4,7 +4,18 @@
 
 The [download inventory](../metadata/downloads.csv) lists 25 locations: 12 WP series, 10 WPILGT premises folders, 2 metadata folders, and 1 ILS folder. A location is not a verified file and the premises identifiers need reconciliation across components.
 
-The publicly visible preview of [WP/APT1.csv](https://drive.google.com/file/d/1V9t0CF1re0DFHXqDDa9hba87DNaB3Nvm/view) showed columns `timestamp`, `Vrms`, and `real_power`, date-time strings in day/month/year order and a 10-second interval in the visible excerpt. Full file bytes, complete coverage, timezone, measurement units, and all other file schemas remain unverified. No raw files were changed.
+All 99 file metadata records in the published Google Drive WP and WPILGT folders were inspected on 2026-12-11. The [file inventory](../metadata/file_inventory.csv) records source sizes and provider-reported MD5 values; none of these values has been independently recalculated from downloaded bytes.
+
+- WP: 12 CSV series (319,870,168 bytes) and 14 YAML files.
+- WPILGT: 62 CSVs (1,521,575,042 bytes), comprising 9 mains, 44 appliance and 9 event files; 11 YAML files.
+- Total: 99 files, 1,841,461,818 bytes; all source metadata accessible.
+- Critical: Premises 9 TV.csv and Refrigerator.csv both have size 6,707,937 bytes and the same Drive-reported MD5 (fb0938de2d720f17c4c727957de2519e). Verify against original acquisition files before deciding which label or recording is wrong.
+- Premises 7 lacks Events.csv and building7.yaml; the folder has four appliance CSVs and Mains.csv.
+- Premises 9 lacks Mains.csv, consistent with the documented limitation.
+- WP APT10.csv and APT12.csv have an anyone/commenter permission; all other 97 files have anyone/reader permissions. No permissions were changed.
+- ILS is linked separately on SharePoint; it was not inventoried in this Drive audit.
+
+The publicly visible preview of [WP/APT1.csv](https://drive.google.com/file/d/1V9t0CF1re0DFHXqDDa9hba87DNaB3Nvm/view) showed columns `timestamp`, `Vrms`, and `real_power`, date-time strings in day/month/year order and a 10-second interval in the visible excerpt. Complete raw-file transfer to the analysis workspace was blocked despite Drive metadata access. Full file bytes, complete coverage, timezone, measurement units, and all other file schemas remain unverified. No raw files were changed.
 
 ## Automated low-frequency CSV audit
 
