@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use MORED, please cite the associated publication."
+title: "MORED: A Moroccan Buildings' Electricity Consumption Dataset"
+type: dataset
+authors:
+  - family-names: Ahajjam
+    given-names: Mohamed Aymane
+  - family-names: Bonilla Licea
+    given-names: Daniel
+  - family-names: Essayeh
+    given-names: Chaimaa
+  - family-names: Ghogho
+    given-names: Mounir
+  - family-names: Kobbane
+    given-names: Abdellatif
+url: "https://moredataset.github.io/MORED/"
+repository-code: "https://github.com/MOREDataset/MORED"
+preferred-citation:
+  type: article
+  title: "MORED: A Moroccan Buildings' Electricity Consumption Dataset"
+  authors:
+    - family-names: Ahajjam
+      given-names: Mohamed Aymane
+    - family-names: Bonilla Licea
+      given-names: Daniel
+    - family-names: Essayeh
+      given-names: Chaimaa
+    - family-names: Ghogho
+      given-names: Mounir
+    - family-names: Kobbane
+      given-names: Abdellatif
+  journal: Energies
+  year: 2020
+  volume: 13
+  issue: 24
+  start: 6737
+  doi: 10.3390/en13246737
