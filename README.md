@@ -89,7 +89,7 @@ Ahajjam, M. A., Bonilla Licea, D., Essayeh, C., Ghogho, M., & Kobbane, A. (2020)
 ```bibtex
 @article{Ahajjam2020MORED,
   author = {Ahajjam, Mohamed Aymane and Bonilla Licea, Daniel and Essayeh, Chaimaa and Ghogho, Mounir and Kobbane, Abdellatif},
-  title = {{MORED}: A Moroccan Buildings' Electricity Consumption Dataset},
+  title = "{MORED}: A Moroccan Buildings' Electricity Consumption Dataset",
   journal = {Energies},
   year = {2020},
   volume = {13},
