@@ -61,7 +61,7 @@ The lists below retain the existing download destinations from the [official web
 
 - [Combined signature data](https://uirabat-my.sharepoint.com/:f:/g/personal/aymane_ahajjam_uir_ac_ma/ErK9uq8SD11IgljlnxX61LoBVzUZwLd_lqgfWdAaCCGcCA?e=iQJZyC) (nominal sampling rates per paper: 50 kHz and 4 Hz)
 
-A machine-readable list of the published links is provided in [metadata/downloads.csv](metadata/downloads.csv).
+A machine-readable list of the published links is provided in [metadata/downloads.csv](metadata/downloads.csv). The [file inventory](metadata/file_inventory.csv) records size and Drive-reported checksums for 99 published WP/WPILGT files (74 CSV and 25 YAML). The [quality assurance notes](docs/quality-assurance.md) identify known issues, including a matching checksum for two differently labeled appliance CSVs in WPILGT Premises 9. Complete record-level QA and ILS verification remain pending.
 
 The [historical dataset tables](docs/legacy-readme.md) are retained for reference; they are incomplete relative to the current download inventory and their units and classification require reconciliation. See the [data verification guide](docs/data-verification.md).
 

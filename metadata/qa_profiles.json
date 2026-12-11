@@ -1,0 +1,13 @@
+[
+  {
+    "glob": "WP/APT1.csv",
+    "timestamp_column": "timestamp",
+    "timestamp_format": "%d/%m/%Y %H:%M:%S",
+    "expected_interval_seconds": 10,
+    "timezone": "unspecified",
+    "numeric_columns": {
+      "Vrms": {"review_min": 0},
+      "real_power": {}
+    }
+  }
+]
