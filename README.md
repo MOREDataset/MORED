@@ -1,151 +1,110 @@
-<p align="center">
- <img src="LogoX-02.png" width="150" align="middle"/> <img src="TICLab.png" width="180" align="middle"/> <img src="UIR_logo.jpg" width="100" align="middle"/>
- <img src="Header1.jpg" />
-</p>
-
-# Brief Description
-
-Since spring  of  2019, a data acquisition campaign is being conducted to collect data reflecting the electricity consumption  of  different  urban  premises  in different Moroccan cities. MORED is the first open dataset of Moroccan buildings' electricity consumption. It contains labelled WP and IL ground-truth consumption data, labelled IL signatures, and WP consumption data of several Morccan households and Loads. The aim for providing such a dataset is to continue the progress that the field of energy disaggregation knew in the previous decade, by providing a dataset that has more data and utilises the field's recent advances.
-
-<a href="https://youtu.be/KgUv0k4LbCA
-" target="_blank"><img src="Image1.jpg"
-alt="MOREDataset" border="10" class="center"/></a>
-
-MORED offers the following consumption data:
-* Labelled WP and IL goround-truth electricity consumption
-* WP electricity consumption
-* IL signatures 
-
-# Details about acquired data
-## WP and ILGT data
-
-|             | Properties | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
-| ----------  | ---------- | ---------- | ---------- | ---------- | ---------- | ---------- | ---------- | ---------- |
-|**Premises**     | Affluent neighborhood apartment    | .          | .          | .          |   ✓        |         ✓ |          ✓ |          ✓ |
-|             | Affluent neighborhood semi-detached house    | .          | ✓          |    .       |        .   |         . |          .  |          .  |  
-|             | Disadvantaged neighborhood apartment    |        ✓   |          . |         ✓ |     .      |    .       |   .        |          .  | 
-|             | City       | Sale       | Sale       | Sale       | Tetúan     | Rabat     | Tetúan      | Tetúan      |
-|             | Number of occupants | 2         | 7        |  5   |     3  |   2         |     4         |     1         |
-|             | Number of elderly (>65) |  0   |    0   |     0    |       0    |     0    |          0  |          0  |
-|             | Number of adults (<65 and >18) |   2  |       4  |        4  |        3    |         2   |          3|          1|
-|             | Number of rooms  |     5  |          5  |          5  |             5  |     5   |     6 |     3 |  
-|             | Number of floors |  1     |     3       |   1         |    1   |   1   |       1 |       1 |
-|             | Area (m2)  |     50  |     100   |    70     |  103   | 100   |       103 |       103 |
-|             | Ownership  | R  |        B  |        R          |  B  |    R  | B | B |
-|**WP measurements** | Sampling rate (S/s) | 1/5   |     1/5  | 1/5    |       1/5   |         1/5   |         1/5  |         1/5  |  
-|             | Total acquisition duration (days) |     24 |         14 |         80 |            60 |             44 |             40 |             90 |  
-|             | Mean daily consumption (kW)    | 110     | 115   |   220     |    281      |    280    |      295|      206|
-|**IL ground-truth measurements** | Sampling rate (S/s) |1/5   |   1/5   |   1/5 | 1/5   |   1/5  |        1/5|        1/5|
-|             | Total number of monitored Loads | 8      |3   |       3   |          4  |            7  |            3|            2|
-
-## WP data
-
-| Properties | Premises 1 | Premises 2 | Premises 3 | Premises 4 | Premises 5 | Premises 6 | Premises 7 |
-| ----------  | ---------- | ---------- | ---------- | ---------- | ---------- | ---------- | ---------- |
-| Affluent neighborhood apartment     |      .     |        .   |          .  |   .       |      .     |        .    |         ✓ |
-| Affluent neighborhood semi-detached house      |     .      |       .    |         .    |         . |       .   |         ✓   |          .|
-| Disadvantaged neighborhood apartment      |      ✓    |          ✓  |            ✓ | ✓        |      ✓   |           .  | .   |
-|City of residence | Sale   |    Sale  |     Sale  |     Sale  |     Sale |     Sale |     Tetúan |
-|Number of occupants     | 2    |        3  |          8  |          4       |     2    |        2   |          3|
-|Number of elderly (>65)  | 0        |    0     |       0    |        0    | 2   |         0 |            0|
-|Number of adults (<65 and >18)      |    2   |         3  |          5   |         4   |         0   |        2   |          3|
-|Number of rooms  |5       |     5        |    5    |        5  |          5 |           5  |           3|
-|Number of floors  |1         |   1    |        1  |          1  | 1   |         2  |           1|
-|Area (m2)  | 50         | 50    |      50  |        50  |   50   |     100  |       103|
-|Ownership  | R      |      R   |         R   |         R  |      R       |    B   |          B|
-|Sampling rate (S/s) |                             1/10  |    1/10  |    1/10    |  1/10   |   1/10  |   1/5   |      1/5 |
-|Total duration (days) |   45    |      80  |        36  |   33    |      28     |     82    |       15|
-|Mean daily consumption (kW)   |      110   |     115    |    220   |     281    |     28    |    187  |   227|
-
-## ILS data
-
-| Load | Premises 1 | Premises 2 | Premises 3 | Premises 4 | Laboratory | #Brand | Consumption type | #Takes|
-| ---- | ----       | ----       | ----       | ----       | ----       | ----   | ----             | ----  |
-|Blender|  ✓| ✓ |✓ |✓ |. |4 |FSM |1UI |40|
-|Hair dryer | ✓ | ✓ | . | ✓ | . | 3 | FSM | 1UI | 30|
-|Laptop | ✓ | . | . | . | . | 2 | CVD | 1UI | 21|
-|Kettle | . | . | . | ✓ | . | 1 | ON/OFF | 1UI | 10|
-|Hand mixer | . | . | . | ✓ | . | 1 | FSM | 1UI | 10|
-|Stand mixer | . | . | . | ✓ | . | 1 | FSM | 1UI | 10|
-|Toaster | . | . | . | ✓ | . | 1 | ON/OFF | 1UI | 10|
-|Monitor |  ✓   |  .   |  .   |  .   |  .   |  1   |  CVD   |  1UI   |  10|
-|Panini grill | ✓ | ✓ | . | . | . | 2 | ON/OFF | 1UI | 20|
-|Refrigerator | ✓ | ✓ | ✓ | . | . | 3 | CVD | 1UI | 31|
-|Space heater | ✓ | . | . | . | . | 1 | ON/OFF | 1UI | 10|
-|Washing machine | ✓ | . | ✓ | . | . | 2 | CVD | 1UI | 21|
-|WIFI fiber adapter | ✓ | . | . | . | . | 1 | ON/OFF | 1UI | 12|
-|WIFI modem | ✓ | . | . | . | . | 1 | ON/OFF | 1UI | 10|
-|Curling brush | . | ✓ | . | . | . | 1 | ON/OFF | 1UI | 10|
-|Hair curler | . | ✓ | . | . | . | 1 | ON/OFF | 1UI | 10|
-|Hair straightener | . | ✓ | . | . | . | 1 | ON/OFF | 1UI | 10|
-|Ironing machine | ✓ | ✓ | . | . | . | 2 | ON/OFF | 1UI | 20|
-|Oven | . | ✓ | ✓ | . | . | 2 | FSM | 1UI | 20|
-|Vacuum cleaner | . | ✓ | . | . | . | 1 | ON/OFF | 1UI | 10|
-|Water heater | . | ✓ | ✓ | . | . | 2 | ON/OFF | 1UI | 20|
-|PS3 | . | . | ✓ | . | . | 1 | CVD | 1UI | 10|
-|TV | . | . | ✓ | . | . | 1 | CVD | 1UI | 10|
-|3D printer | . | . | . | . | ✓ | 1 | CVD | 1UI | 10|
-|Band saw | . | . | . | . | ✓ | 1 | CVD | 1UI | |
-|Desktop computers | . | . | . | . | ✓ | 1 | CVD | 1UI| 1|
-|Drill press | . | . | . | . | ✓ | 1 | CVD | 1UI | 10|
-|Drilling machine | . | . | . | . | ✓ | 1 | CVD | 1UI| 10|
-|Fan heater | . | . | . | . | ✓ | 1 | CVD | 1UI | 10|
-|Heat gun | . | . | . | . | ✓ | 1 | CVD | 1UI | 10|
-|Immersion heater | . | . | . | . | ✓ | 1 | CVD | 1UI | 10|
-|Impact drill | . | . | . | . | ✓ | 2 | CVD | 1UI |21|
-|Jigsaw | . | . | . | . | ✓ | 1 | CVD | 1UI | 10|
-|Metal cutting saw | . | . | . | . | ✓ | 1 | CVD | 1UI | 10|
-|Paint curing lamp | . | . | . | . | ✓ | 1 | CVD | 1UI| 10|
-|Sling miter saw | . | . | . | . | ✓ | 1 | CVD | 1UI | 10|
-|Combined grinder & polisher | . | . | . | . | ✓ | 1 | CVD | 3UI | 10|
-
-# DOWNLOAD
-## **WPILGT data**
-  * _Apartment in a disadvantageous neighbourhood_
-    * [Premises 1](https://drive.google.com/drive/folders/1zWr04V7ep8GxawXsVvhh4MdIZwq5X_d7?usp=sharing)
-    * [Premises 3](https://drive.google.com/drive/folders/1HaGMTDxbNj6zcs-ZGN06uXtWrteH0rGk?usp=sharing)
-    * [Premises 7](https://drive.google.com/drive/folders/14N0al7aUt3pxcO_GbM8CXc27DAAL0xEX?usp=sharing)**<sup>`new`</sup>**
-    * [Premises 10](https://drive.google.com/drive/folders/12qkV7gFXmj6anjVuyd5BFbtsfhv2rmyH?usp=sharing)**<sup>`new`</sup>**
-  * _Semi-Detached House in an affluent neighbourhood_
-    * [Premises 2](https://drive.google.com/drive/folders/1KqjpGxbDYH_Qa24in1cXaFyihwhUl5y7?usp=sharing)
-    * [Premises 9*](https://drive.google.com/drive/folders/14Ymk9jJTxjX4IzzKSJQ1AgL8oNwUi_Sq?usp=sharing)**<sup>`new`</sup>**
-  * _Apartment in an affluent neighbourhood_
-    * [Premises 4](https://drive.google.com/drive/folders/1VRsbqt2ho62IFW1PAfGASWvWEomfM12l?usp=sharing)
-    * [Premises 5](https://drive.google.com/drive/folders/1jfJSoQrNkPHKF08UhJvUbn33A0cPpByF?usp=sharing)
-    * [Premises 6](https://drive.google.com/drive/folders/1KSk8HO0wgxMvQxkfyY1Pf7NlRbnUSyvb?usp=sharing)
-    * [Premises 8](https://drive.google.com/drive/folders/1HMDZo8jD5cImA-7X6zui0o0Mv12F3fvK?usp=sharing)**<sup>`new`</sup>**
-  * [_metadata_](https://drive.google.com/drive/folders/1ylZD7F0xMY5DZSpDUPNXyx-cZSdbE43e?usp=sharing)
-
-*: The data desciribing the whole-house electricity consumption of this household is not available.  
-
-## **WP data**
-  * _Apartment in a disadvantageous neighbourhood_
-    * [Premises 1](https://drive.google.com/file/d/1V9t0CF1re0DFHXqDDa9hba87DNaB3Nvm/view?usp=sharing)
-    * [Premises 2](https://drive.google.com/file/d/1Th8jFVNpv2K-81KezYgHJSmvq93jNl7i/view?usp=sharing)
-    * [Premises 3](https://drive.google.com/file/d/1H8_IHfaVBkwfahQpqUzlHbbPLfDBMmhN/view?usp=sharing)
-    * [Premises 4](https://drive.google.com/file/d/1niSxTd3dfrNKo9w4-S41XtU1_bF-br73/view?usp=sharing)
-    * [Premises 5](https://drive.google.com/file/d/1J1Eu2VfMRNQKxOlRmF3FY6Z_ZjHcW5TW/view?usp=sharing)
-    * [Premises 8](https://drive.google.com/file/d/1OC9vEv-bknnaEzVSKxMKhagrsUBfNVAh/view?usp=sharing)**<sup>`new`</sup>**
-    * [Premises 12](https://drive.google.com/file/d/1YTTLcsexpEEOlo7QShtRXe2qUbBPGBFB/view?usp=sharing)**<sup>`new`</sup>**
-  * _Semi-Detached House in an affluent neighbourhood_
-    * [Premises 6](https://drive.google.com/file/d/1ept4Kbbei_czsGdMwCbg59bS2biBlhlx/view?usp=sharing)
-  * _Apartment in an affluent neighbourhood_
-    * [Premises 7](https://drive.google.com/file/d/17QD-xWMORwvNKV6gZhhFSOymRbuPCx5R/view?usp=sharing)
-    * [Premises 9](https://drive.google.com/file/d/13PsJ0eR-CJHnPUkQAdVzD6jerjuLaGrW/view?usp=sharing)**<sup>`new`</sup>**
-    * [Premises 10](https://drive.google.com/file/d/14kHxrpSHk8_m8k1eRTfmNBi9pzPEmS6r/view?usp=sharing)**<sup>`new`</sup>**
-    * [Premises 11](https://drive.google.com/file/d/1U-MKHjauD9IJUVv_a0-WZQFkVJ9AfSTV/view?usp=sharing)**<sup>`new`</sup>**
-  * [_metadata_](https://drive.google.com/drive/folders/17HL1gYyvW8oO2wiG5mDLct3lFGZcXune?usp=sharing)  
-
-## **ILS data**
-   * [all loads (50Hz and 4Hz)](https://uirabat-my.sharepoint.com/:f:/g/personal/aymane_ahajjam_uir_ac_ma/ErK9uq8SD11IgljlnxX61LoBVzUZwLd_lqgfWdAaCCGcCA?e=iQJZyC)
-
-# Reference
-For more information about the dataset, please refer to (and cite) the following paper:
-Ahajjam, M.A.; Bonilla Licea, D.; Essayeh, C.; Ghogho, M.; Kobbane, A. [MORED: A Moroccan Buildings’ Electricity Consumption Dataset.](https://doi.org/10.3390/en13246737) Energies 2020, 13, 6737.
-
-BIBTEX:
-> @article{Ahajjam_2020, title={MORED: A Moroccan Buildings’ Electricity Consumption Dataset}, volume={13}, ISSN={1996-1073}, url={http://dx.doi.org/10.3390/en13246737}, DOI= {10.3390/en13246737}, number={24}, journal={Energies}, publisher={MDPI AG}, author={Ahajjam, Mohamed Aymane and Bonilla Licea, Daniel and Essayeh, Chaimaa and Ghogho, Mounir and Kobbane, Abdellatif}, year={2020}, month={Dec}, pages={6737}}
+# MORED — Moroccan Buildings' Electricity Consumption Dataset
 
 <p align="center">
-We appreciate all the residents who have accepted us in their households and collaborated with us to collect MORED.  <br /> :raised_hands: THANK YOU! :raised_hands:
+  <img src="LogoX-02.png" width="150" alt="MORED"/> <img src="TICLab.png" width="180" alt="TICLab"/> <img src="UIR_logo.jpg" width="100" alt="International University of Rabat"/>
+  <img src="Header1.jpg" alt="MORED project banner"/>
 </p>
+
+[Project website](https://moredataset.github.io/MORED/) · [Dataset paper](https://doi.org/10.3390/en13246737) · [Report a data issue](https://github.com/MOREDataset/MORED/issues)
+
+Measured electricity consumption data from Moroccan premises, including whole-premises time series, appliance-level ground-truth measurements and labeled individual-load electrical signatures for energy disaggregation, appliance recognition and energy analytics.
+
+MORED was developed at TICLab, International University of Rabat (UIR), within the PVBuild project. The dataset includes measurements from different socioeconomic and residential settings in Morocco, with additional individual-load measurements from laboratory and industrial equipment. See the [2020 paper](https://doi.org/10.3390/en13246737) for the collection methodology and original data description.
+
+[Watch the MORED project video](https://youtu.be/KgUv0k4LbCA).
+
+## Dataset at a glance
+
+| Component | Measurements described in the paper | Nominal sampling | Current download inventory |
+| --- | --- | --- | --- |
+| WP | Whole-premises voltage and active power | 5 s or 10 s | 12 premises entries |
+| WPILGT | Whole-premises and individual-load voltage and active power; appliance on/off events | 5 s | 10 premises entries; premises 9 lacks whole-premises data according to the website |
+| ILS | Current and voltage waveforms; derived current, voltage, active and reactive power; operating-state labels | 50 kHz waveforms; 4 Hz features | One combined download; the 2020 paper describes 37 classes and 52 loads |
+
+The download inventory reflects the published website, not an independently validated count of distinct households or files. Actual measurement periods, sampling intervals, gaps, timestamps, units and class counts should be verified against the files. The paper describes CSV measurements and event labels, YAML NILM metadata and TDMS for original signature recordings.
+
+## Download
+
+The lists below retain the existing download destinations from the [official website](https://moredataset.github.io/MORED/). Access and file contents have not yet been independently validated. If a link fails, please [report it](https://github.com/MOREDataset/MORED/issues).
+
+### Whole premises and individual-load ground truth (WPILGT)
+
+- [Premises 1](https://drive.google.com/drive/folders/1zWr04V7ep8GxawXsVvhh4MdIZwq5X_d7?usp=sharing)
+- [Premises 2](https://drive.google.com/drive/folders/1KqjpGxbDYH_Qa24in1cXaFyihwhUl5y7?usp=sharing)
+- [Premises 3](https://drive.google.com/drive/folders/1HaGMTDxbNj6zcs-ZGN06uXtWrteH0rGk?usp=sharing)
+- [Premises 4](https://drive.google.com/drive/folders/1VRsbqt2ho62IFW1PAfGASWvWEomfM12l?usp=sharing)
+- [Premises 5](https://drive.google.com/drive/folders/1jfJSoQrNkPHKF08UhJvUbn33A0cPpByF?usp=sharing)
+- [Premises 6](https://drive.google.com/drive/folders/1KSk8HO0wgxMvQxkfyY1Pf7NlRbnUSyvb?usp=sharing)
+- [Premises 7](https://drive.google.com/drive/folders/14N0al7aUt3pxcO_GbM8CXc27DAAL0xEX?usp=sharing)
+- [Premises 8](https://drive.google.com/drive/folders/1HMDZo8jD5cImA-7X6zui0o0Mv12F3fvK?usp=sharing)
+- [Premises 9](https://drive.google.com/drive/folders/14Ymk9jJTxjX4IzzKSJQ1AgL8oNwUi_Sq?usp=sharing) — Whole-premises data reported unavailable
+- [Premises 10](https://drive.google.com/drive/folders/12qkV7gFXmj6anjVuyd5BFbtsfhv2rmyH?usp=sharing)
+- [Metadata](https://drive.google.com/drive/folders/1ylZD7F0xMY5DZSpDUPNXyx-cZSdbE43e?usp=sharing)
+
+### Whole premises (WP)
+
+- [Premises 1](https://drive.google.com/file/d/1V9t0CF1re0DFHXqDDa9hba87DNaB3Nvm/view?usp=sharing)
+- [Premises 2](https://drive.google.com/file/d/1Th8jFVNpv2K-81KezYgHJSmvq93jNl7i/view?usp=sharing)
+- [Premises 3](https://drive.google.com/file/d/1H8_IHfaVBkwfahQpqUzlHbbPLfDBMmhN/view?usp=sharing)
+- [Premises 4](https://drive.google.com/file/d/1niSxTd3dfrNKo9w4-S41XtU1_bF-br73/view?usp=sharing)
+- [Premises 5](https://drive.google.com/file/d/1J1Eu2VfMRNQKxOlRmF3FY6Z_ZjHcW5TW/view?usp=sharing)
+- [Premises 6](https://drive.google.com/file/d/1ept4Kbbei_czsGdMwCbg59bS2biBlhlx/view?usp=sharing)
+- [Premises 7](https://drive.google.com/file/d/17QD-xWMORwvNKV6gZhhFSOymRbuPCx5R/view?usp=sharing)
+- [Premises 8](https://drive.google.com/file/d/1OC9vEv-bknnaEzVSKxMKhagrsUBfNVAh/view?usp=sharing)
+- [Premises 9](https://drive.google.com/file/d/13PsJ0eR-CJHnPUkQAdVzD6jerjuLaGrW/view?usp=sharing)
+- [Premises 10](https://drive.google.com/file/d/14kHxrpSHk8_m8k1eRTfmNBi9pzPEmS6r/view?usp=sharing)
+- [Premises 11](https://drive.google.com/file/d/1U-MKHjauD9IJUVv_a0-WZQFkVJ9AfSTV/view?usp=sharing)
+- [Premises 12](https://drive.google.com/file/d/1YTTLcsexpEEOlo7QShtRXe2qUbBPGBFB/view?usp=sharing)
+- [Metadata](https://drive.google.com/drive/folders/17HL1gYyvW8oO2wiG5mDLct3lFGZcXune?usp=sharing)
+
+### Individual-load signatures (ILS)
+
+- [Combined signature data](https://uirabat-my.sharepoint.com/:f:/g/personal/aymane_ahajjam_uir_ac_ma/ErK9uq8SD11IgljlnxX61LoBVzUZwLd_lqgfWdAaCCGcCA?e=iQJZyC) (nominal sampling rates per paper: 50 kHz and 4 Hz)
+
+A machine-readable list of the published links is provided in [metadata/downloads.csv](metadata/downloads.csv).
+
+The [historical dataset tables](docs/legacy-readme.md) are retained for reference; they are incomplete relative to the current download inventory and their units and classification require reconciliation. See the [data verification guide](docs/data-verification.md).
+
+## Research applications
+
+- Non-intrusive load monitoring (NILM) and appliance-level energy disaggregation.
+- Appliance event detection and load signature classification.
+- Household load profiling and electricity demand forecasting.
+- Cross-dataset transfer learning and evaluation of geographic generalization.
+
+Choose WP for aggregate-demand research, WPILGT for comparing aggregate signals with available appliance ground truth, and ILS for signature-based methods. For reproducible model evaluation, separate premises or physical appliance instances between training and testing where feasible; avoid random splitting of adjacent highly correlated samples. Do not interpret the monitored premises as a representative national sample.
+
+## Getting started
+
+1. Download one relevant subset and its accompanying metadata.
+2. Inspect its CSV headers, timestamp conventions, units and gaps before analysis.
+3. Run the local inventory helper: `python scripts/inventory.py /path/to/downloads --output inventory.csv`. It records paths, file sizes, SHA-256 checksums and first CSV rows without inferring field semantics.
+4. [Follow the Python quick-start guide](docs/quickstart.md) for safe inspection of a CSV file.
+5. Consult the methodology in the [paper](https://doi.org/10.3390/en13246737) before converting timestamps or aggregating energy. Do not silently fill missing measurements.
+
+## Citation
+
+Ahajjam, M. A., Bonilla Licea, D., Essayeh, C., Ghogho, M., & Kobbane, A. (2020). MORED: A Moroccan Buildings’ Electricity Consumption Dataset. *Energies, 13*(24), 6737. [doi:10.3390/en13246737](https://doi.org/10.3390/en13246737).
+
+```bibtex
+@article{Ahajjam2020MORED,
+  author = {Ahajjam, Mohamed Aymane and Bonilla Licea, Daniel and Essayeh, Chaimaa and Ghogho, Mounir and Kobbane, Abdellatif},
+  title = {{MORED}: A Moroccan Buildings' Electricity Consumption Dataset},
+  journal = {Energies},
+  year = {2020},
+  volume = {13},
+  number = {24},
+  pages = {6737},
+  doi = {10.3390/en13246737}
+}
+```
+
+The DOI is for the associated article, not an independently archived dataset version. Record the download date and file checksums until version-specific dataset identifiers are available.
+
+## Licensing and responsible use
+
+The article is published under CC BY 4.0. This does not establish the license for every downloaded data file or repository asset. Confirm the applicable dataset terms before redistribution or commercial reuse. Treat household-level data responsibly and do not attempt to identify participants.
+
+## Acknowledgments
+
+We thank the participating households, TICLab at the International University of Rabat, and the PVBuild project team. Collection was supported by USAID; the article also acknowledges IRESEN support through MORESOLAR. See the publication for funding and author contributions.

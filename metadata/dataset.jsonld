@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "MORED: A Moroccan Buildings’ Electricity Consumption Dataset",
+  "alternateName": "MORED",
+  "description": "Measured electricity consumption data from Moroccan premises, including whole-premises time series, appliance-level ground-truth measurements and labeled individual-load electrical signatures for energy disaggregation, appliance recognition and energy analytics.",
+  "url": "https://moredataset.github.io/MORED/",
+  "sameAs": "https://github.com/MOREDataset/MORED",
+  "creator": [
+    {
+      "@type": "Person",
+      "name": "Mohamed Aymane Ahajjam"
+    },
+    {
+      "@type": "Person",
+      "name": "Daniel Bonilla Licea"
+    },
+    {
+      "@type": "Person",
+      "name": "Chaimaa Essayeh"
+    },
+    {
+      "@type": "Person",
+      "name": "Mounir Ghogho"
+    },
+    {
+      "@type": "Person",
+      "name": "Abdellatif Kobbane"
+    }
+  ],
+  "spatialCoverage": {
+    "@type": "Place",
+    "name": "Morocco"
+  },
+  "keywords": [
+    "electricity consumption",
+    "non-intrusive load monitoring",
+    "NILM",
+    "energy disaggregation",
+    "appliance recognition",
+    "load forecasting",
+    "smart meters",
+    "Morocco"
+  ],
+  "citation": {"@type":"ScholarlyArticle","name":"MORED: A Moroccan Buildings’ Electricity Consumption Dataset","identifier":"https://doi.org/10.3390/en13246737","url":"https://doi.org/10.3390/en13246737"}
+}

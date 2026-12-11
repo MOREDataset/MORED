@@ -17,3 +17,7 @@
 
 theme: jekyll-theme-minimal
 image: /Header1.jpg
+
+# Dataset landing page metadata (GitHub Pages)
+title: "MORED — Moroccan Buildings' Electricity Consumption Dataset"
+description: "Moroccan whole-premises electricity measurements, appliance-level ground truth and individual-load signatures for energy disaggregation and energy analytics."
