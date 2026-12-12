@@ -3,49 +3,171 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Dataset",
-  "name": "MORED: A Moroccan Buildings’ Electricity Consumption Dataset",
-  "alternateName": "MORED",
-  "description": "Measured electricity consumption data from Moroccan premises, including whole-premises time series, appliance-level ground-truth measurements and labeled individual-load electrical signatures for energy disaggregation, appliance recognition and energy analytics.",
-  "url": "https://moredataset.github.io/MORED/",
-  "sameAs": "https://github.com/MOREDataset/MORED",
-  "creator": [
+  "@graph": [
     {
-      "@type": "Person",
-      "name": "Mohamed Aymane Ahajjam"
+      "@type": "Dataset",
+      "name": "MORED: A Moroccan Buildings’ Electricity Consumption Dataset",
+      "alternateName": "MORED",
+      "description": "Measured electricity consumption data from Moroccan premises, including whole-premises time series, appliance-level ground-truth measurements and labeled individual-load electrical signatures for energy disaggregation, appliance recognition and energy analytics. The WP and WPILGT source files have been audited (54,297,817 measurement rows and 5,219,784 event rows); the curated low-frequency v2.0 archive is published on Zenodo. ILS remains unaudited.",
+      "url": "https://moredataset.github.io/MORED/",
+      "sameAs": "https://github.com/MOREDataset/MORED",
+      "creator": [
+        {
+          "@type": "Person",
+          "name": "Mohamed Aymane Ahajjam"
+        },
+        {
+          "@type": "Person",
+          "name": "Daniel Bonilla Licea"
+        },
+        {
+          "@type": "Person",
+          "name": "Chaimaa Essayeh"
+        },
+        {
+          "@type": "Person",
+          "name": "Mounir Ghogho"
+        },
+        {
+          "@type": "Person",
+          "name": "Abdellatif Kobbane"
+        }
+      ],
+      "spatialCoverage": {
+        "@type": "Place",
+        "name": "Morocco"
+      },
+      "keywords": [
+        "electricity consumption",
+        "non-intrusive load monitoring",
+        "NILM",
+        "energy disaggregation",
+        "appliance recognition",
+        "load forecasting",
+        "smart meters",
+        "Morocco",
+        "time series",
+        "electricity demand",
+        "appliance-level electricity data",
+        "Africa"
+      ],
+      "citation": {
+        "@type": "ScholarlyArticle",
+        "name": "MORED: A Moroccan Buildings’ Electricity Consumption Dataset",
+        "identifier": "https://doi.org/10.3390/en13246737",
+        "url": "https://doi.org/10.3390/en13246737"
+      },
+      "dateModified": "2026-12-12",
+      "inLanguage": "en",
+      "variableMeasured": [
+        {
+          "@type": "PropertyValue",
+          "name": "RMS voltage as reported",
+          "unitText": "V"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Active power as reported",
+          "unitText": "W"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "Appliance event labels"
+        }
+      ],
+      "measurementTechnique": "Low-frequency emonPi acquisition as described in the 2020 paper; 5 s and 10 s sampling observed in WP/WPILGT; separate ILS waveforms and features are described in the paper.",
+      "@id": "https://moredataset.github.io/MORED/#dataset",
+      "hasPart": {
+        "@id": "https://doi.org/10.5281/zenodo.25136506"
+      }
     },
     {
-      "@type": "Person",
-      "name": "Daniel Bonilla Licea"
-    },
-    {
-      "@type": "Person",
-      "name": "Chaimaa Essayeh"
-    },
-    {
-      "@type": "Person",
-      "name": "Mounir Ghogho"
-    },
-    {
-      "@type": "Person",
-      "name": "Abdellatif Kobbane"
+      "@type": "Dataset",
+      "@id": "https://doi.org/10.5281/zenodo.25136506",
+      "name": "MORED v2.0: Moroccan Buildings’ Electricity Consumption Dataset (Curated Low-Frequency Measurements)",
+      "description": "Curated low-frequency WP and WPILGT measurements and appliance event labels from Moroccan premises. Core: 44,778,252 measurement and 5,219,784 event records; exploratory extension: 7,714,866 additional source rows plus a sparse APT9 overlay. ILS excluded; estimates and recorded power caveats documented.",
+      "url": "https://zenodo.org/records/25136506",
+      "identifier": "https://doi.org/10.5281/zenodo.25136506",
+      "version": "2.0",
+      "datePublished": "2026-12-12",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "creator": [
+        {
+          "@type": "Person",
+          "name": "Mohamed Aymane Ahajjam"
+        },
+        {
+          "@type": "Person",
+          "name": "Daniel Bonilla Licea"
+        },
+        {
+          "@type": "Person",
+          "name": "Chaimaa Essayeh"
+        },
+        {
+          "@type": "Person",
+          "name": "Mounir Ghogho"
+        },
+        {
+          "@type": "Person",
+          "name": "Abdellatif Kobbane"
+        }
+      ],
+      "publisher": {
+        "@type": "Organization",
+        "name": "Zenodo"
+      },
+      "isPartOf": {
+        "@id": "https://moredataset.github.io/MORED/#dataset"
+      },
+      "citation": {
+        "@type": "ScholarlyArticle",
+        "name": "MORED: A Moroccan Buildings’ Electricity Consumption Dataset",
+        "identifier": "https://doi.org/10.3390/en13246737",
+        "url": "https://doi.org/10.3390/en13246737"
+      },
+      "keywords": [
+        "electricity consumption",
+        "non-intrusive load monitoring",
+        "NILM",
+        "energy disaggregation",
+        "appliance recognition",
+        "load forecasting",
+        "smart meters",
+        "Morocco",
+        "time series",
+        "electricity demand",
+        "appliance-level electricity data",
+        "Africa"
+      ],
+      "spatialCoverage": {
+        "@type": "Place",
+        "name": "Morocco"
+      },
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "name": "MORED-v2.0-core.zip",
+          "contentUrl": "https://zenodo.org/records/25136506/files/MORED-v2.0-core.zip?download=1",
+          "encodingFormat": "application/zip",
+          "contentSize": "309553065 bytes"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "MORED-v2.0-voltage-extension.zip",
+          "contentUrl": "https://zenodo.org/records/25136506/files/MORED-v2.0-voltage-extension.zip?download=1",
+          "encodingFormat": "application/zip",
+          "contentSize": "65569154 bytes"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "SHA256SUMS.txt",
+          "contentUrl": "https://zenodo.org/records/25136506/files/SHA256SUMS.txt?download=1",
+          "encodingFormat": "text/plain"
+        }
+      ]
     }
-  ],
-  "spatialCoverage": {
-    "@type": "Place",
-    "name": "Morocco"
-  },
-  "keywords": [
-    "electricity consumption",
-    "non-intrusive load monitoring",
-    "NILM",
-    "energy disaggregation",
-    "appliance recognition",
-    "load forecasting",
-    "smart meters",
-    "Morocco"
-  ],
-  "citation": {"@type":"ScholarlyArticle","name":"MORED: A Moroccan Buildings’ Electricity Consumption Dataset","identifier":"https://doi.org/10.3390/en13246737","url":"https://doi.org/10.3390/en13246737"}
+  ]
 }
 </script>
 {% endif %}
