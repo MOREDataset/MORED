@@ -5,11 +5,11 @@
   "components": {
     "WP": {
       "source_premises_entries": 12,
-      "candidate_premises_with_measurements": 11,
-      "candidate_mains_files": 11,
+      "candidate_premises_with_measurements": 10,
+      "candidate_mains_files": 10,
       "candidate_appliance_files": 0,
       "candidate_event_files": 0,
-      "candidate_measurement_rows": 9893297,
+      "candidate_measurement_rows": 8553460,
       "candidate_event_rows": 0,
       "observed_sampling_seconds": [
         5,
@@ -20,9 +20,9 @@
       "source_premises_entries": 10,
       "candidate_premises_with_measurements": 10,
       "candidate_mains_files": 7,
-      "candidate_appliance_files": 38,
+      "candidate_appliance_files": 37,
       "candidate_event_files": 9,
-      "candidate_measurement_rows": 36647892,
+      "candidate_measurement_rows": 36224792,
       "candidate_event_rows": 5219784,
       "observed_sampling_seconds": [
         5,

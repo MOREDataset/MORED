@@ -6,16 +6,16 @@ This guide interprets the [December 2026 low-frequency audit](quality-assurance.
 
 | Use | Recommendation |
 | --- | --- |
-| Voltage analysis | Start with the 30 screened voltage channels; 26 require row review and 9 are held. Review coverage and measurement provenance even for screened channels. |
-| Active-power analysis | 33 screened channels, 23 requiring row review, 9 held. A screened label is not a sensor calibration or independent validation. |
-| Aggregate-to-appliance NILM | Of 44 appliance channels, 30 are candidate pairs after row checks and timestamp alignment; 9 are held because the appliance or mains power requires review, and 5 have no mains. Pair only within the same published premises. |
+| Voltage analysis | Start with the 29 screened voltage channels; 25 require row review and 11 are held. Review coverage and measurement provenance even for screened channels. |
+| Active-power analysis | 32 screened channels, 22 requiring row review, 11 held. A screened label is not a sensor calibration or independent validation. |
+| Aggregate-to-appliance NILM | Of 44 appliance channels, 29 are candidate pairs after row checks and timestamp alignment; 10 are held because the appliance or mains power requires review, and 5 have no mains. Pair only within the same published premises. |
 | Event-driven NILM | Use the event-file-available indicator and inspect the [label alignment table](../metadata/qa/event_label_alignment.csv). P7 has no event file. The available labels are timestamp-aligned, not independently verified against appliance states. |
 
 The manifest does not infer a common household identity across WP and WPILGT. Never join on row index, and avoid random train/test splitting of adjacent time samples. For coverage and gaps refer to the detailed [file QA table](../metadata/qa/file_qa.csv).
 
 ### Provisional screening policy
 
-- **hold:** source hashes are duplicated across measurement files, the targeted voltage/power comparison has at least 98% numerical equality, or more than 10% of rows have zero voltage or positive voltage outside the diagnostic 180–260 V interval. Conservatively hold both voltage and active power until their independent provenance is confirmed. This does not assert that active power is necessarily wrong.
+- **hold:** source hashes are duplicated across measurement files, the targeted voltage/power comparison has at least 98% numerical equality, or more than 10% of rows have zero voltage or positive voltage outside the diagnostic 180–260 V interval. The revised policy additionally holds APT10 (contained exactly in APT12) and P1 Washing_machine (nominal 230 V, uncertain power mode). Conservatively hold both voltage and active power until their independent provenance is confirmed. This does not assert that active power is necessarily wrong.
 - **row_review:** individual values require inspection (missing/nonfinite values, negative voltage, negative active power, positive power with zero voltage, or diagnostic voltage range exceedance as applicable).
 - **screened:** no such field-specific flag was detected. Still inspect duplicates, gaps, coverage and appropriate unit/clock assumptions.
 - Coverage below 95% and exact duplicate rows are separate flags, not automatic exclusions. The 95%, 98% and 10% thresholds are explicitly chosen screening rules, not regulatory standards, device specifications, or validated thresholds.
@@ -23,7 +23,8 @@ The manifest does not infer a common household identity across WP and WPILGT. Ne
 The manifest can be regenerated without downloading the data:
 
 ```sh
-python scripts/build_usage_manifest.py --qa-dir metadata/qa --inventory metadata/file_inventory.csv --output channel_usage.csv
+python scripts/build_usage_manifest.py --qa-dir metadata/qa --inventory metadata/file_inventory.csv --output channel_usage_v1.csv
+python scripts/revise_usage_manifest.py channel_usage_v1.csv channel_usage.csv
 ```
 
 ## Curated release: proposed workflow
@@ -42,3 +43,5 @@ Retain the high-frequency ILS link separately. It may be valuable for waveform/s
 ## Evidence and limitations
 
 The [methodology paper](https://doi.org/10.3390/en13246737) describes collection and semantics. The audit establishes current downloaded-file integrity, structural consistency, coverage and flagged anomalies, not provenance or physical truth. The current dataset's licensing and timezone handling remain unconfirmed; this guide deliberately does not alter measurements or public access.
+
+The project owner confirmed that the original pre-export acquisition files are unavailable. The [voltage recovery investigation](voltage-recovery.md) documents validated and exploratory estimates separately; none are included in the conservative core.

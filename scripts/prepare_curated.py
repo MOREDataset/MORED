@@ -153,7 +153,7 @@ def build(root, inventory_file, manifest_file, output):
         'flags':FLAGS,'input_inventory_sha256':digest(inventory_file,'sha256'),
         'channel_usage_sha256':digest(manifest_file,'sha256'),
         'pandas_version':pd.__version__,'numpy_version':np.__version__,
-        'notes':'Nine held measurement files omitted; event labels remain unchanged and held-label occurrences are identified. No YAML copied; see source inventory and metadata reconciliation. No resampling, interpolation or inferred values.'
+        'notes':f'{sum(r["action"]=="held_not_exported" for r in records)} held measurement files omitted; event labels remain unchanged and held-label occurrences are identified. No YAML copied; see source inventory and metadata reconciliation. No resampling, interpolation or inferred values.'
     },indent=2)+'\n',encoding='utf-8')
     return records
 

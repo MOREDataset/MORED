@@ -1,0 +1,4 @@
+data_path,rows,nominal_230_rows,zero_rows,nominal_230_pct
+WPILGT/Premises 1/Washing_machine.csv,423100,423091,9,99.99787284329945
+WPILGT/Premises 9/TV.csv,232401,232401,0,100.0
+WPILGT/Premises 9/Refrigerator.csv,232401,232401,0,100.0

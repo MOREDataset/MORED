@@ -1,7 +1,7 @@
 {
   "status": "local_curated_candidate_not_published",
   "policy_versions": [
-    "2026-12-12-v1"
+    "2026-12-12-v2"
   ],
   "timestamp": "ISO 8601 naive, original declared clock not independently verified",
   "flags": {
@@ -13,8 +13,8 @@
     "voltage_review_range": 32
   },
   "input_inventory_sha256": "842e3d0ecb354df49d86e04401ea7476971c601f855bc6e14b17623783f3e0fd",
-  "channel_usage_sha256": "b3168591e55f28d96f2652a11ec9d02eec082d38719a83b01f85997cde52001c",
+  "channel_usage_sha256": "292833cbb0ecba4b96ff041f118080fb2a44e8da70392739887e2053e9f2fe60",
   "pandas_version": "2.2.3",
   "numpy_version": "2.3.5",
-  "notes": "Nine held measurement files omitted; event labels remain unchanged and held-label occurrences are identified. No YAML copied; see source inventory and metadata reconciliation. No resampling, interpolation or inferred values."
+  "notes": "Eleven held measurement files omitted; event labels remain unchanged and held-label occurrences identified. No YAML copied, resampling, interpolation or inferred values in conservative core. Optional recovery extension separate."
 }
