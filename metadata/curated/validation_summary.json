@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "verified_outputs": 63,
+  "verified_measurement_files": 54,
+  "verified_event_files": 9,
+  "held_measurement_files": 11,
+  "legacy_metadata_not_copied": 25,
+  "measurement_rows": 44778252,
+  "event_rows": 5219784,
+  "duplicate_rows_removed": 60,
+  "measurement_rows_flagged": 25173,
+  "event_rows_with_held_labels": 2197861
+}

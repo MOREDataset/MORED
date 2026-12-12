@@ -1,0 +1,10 @@
+data_path,verified_rows,verified_estimates,estimated_min_v,estimated_max_v,estimated_outside_180_260,source_columns_unchanged
+WPILGT/Premises 1/Washing_machine.csv,423100,381120,213.32,243.645,0,True
+WPILGT/Premises 3/Mains.csv,1261765,1232452,180.0,259.95,0,True
+WPILGT/Premises 3/Refrigerator.csv,1191392,870156,176.03,255.98,701,True
+WPILGT/Premises 4/Mains.csv,938827,938475,220.5,249.53,0,True
+WPILGT/Premises 7/Refrigerator.csv,924050,924050,222.61,252.0,0,True
+WPILGT/Premises 8/TV.csv,1583347,1573184,220.57,248.31,0,True
+WPILGT/Premises 10/Refrigerator.csv,1160482,1160474,229.52,254.35,0,True
+WP/Premises 7/APT7.csv,231903,523,180.009,231.64,0,True
+WP/Premises 9/APT9.csv,8832,8832,226.915,246.815,0,True

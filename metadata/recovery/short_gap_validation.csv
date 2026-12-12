@@ -1,0 +1,4 @@
+file,rows,candidate_missing_or_bad_rows,candidate_gap_runs,modal_interval_sec,bounded_short_gap_runs,bounded_short_gap_rows,largest_gap_rows,test_masked_rows,interpolation_mae_v,interpolation_p95_abs_v,constant_mae_v
+APT6.csv,1346393,2056,1,5,0,0,2056,0,,,
+APT7.csv,231903,128405,235,5,166,523,27280,177510,0.4929499044189128,1.2247058823529358,8.142586164159775
+APT9.csv,1568965,8833,8833,5,8832,8832,1,5000,0.32182299999999975,0.9450000000000216,2.4698560000000005

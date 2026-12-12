@@ -1,0 +1,56 @@
+{
+  "title": "MORED low-frequency curated candidate",
+  "status": "not published; provisional quality-screened derivative",
+  "source_article_doi": "10.3390/en13246737",
+  "components": {
+    "WP": {
+      "source_premises_entries": 12,
+      "candidate_premises_with_measurements": 10,
+      "candidate_mains_files": 10,
+      "candidate_appliance_files": 0,
+      "candidate_event_files": 0,
+      "candidate_measurement_rows": 8553460,
+      "candidate_event_rows": 0,
+      "observed_sampling_seconds": [
+        5,
+        10
+      ]
+    },
+    "WPILGT": {
+      "source_premises_entries": 10,
+      "candidate_premises_with_measurements": 10,
+      "candidate_mains_files": 7,
+      "candidate_appliance_files": 37,
+      "candidate_event_files": 9,
+      "candidate_measurement_rows": 36224792,
+      "candidate_event_rows": 5219784,
+      "observed_sampling_seconds": [
+        5,
+        10
+      ]
+    }
+  },
+  "timestamp_representation": "ISO 8601 local/naive; source YAML declares GMT+01:00; actual timezone and DST handling not independently verified",
+  "measurement_fields": {
+    "timestamp": "Canonical timestamp, no timezone suffix",
+    "Vrms": "Source RMS voltage, reported in volts; invalid/missing and negative values blanked",
+    "real_power": "Source active power, reported in watts; nonfinite/missing values blanked; negative finite values flagged and retained",
+    "quality_flag": "Sum of independent bit flags; zero means none of the specified row flags"
+  },
+  "row_flag_bits": {
+    "voltage_missing_or_nonfinite": 1,
+    "negative_voltage_masked": 2,
+    "power_missing_or_nonfinite": 4,
+    "negative_power_retained": 8,
+    "positive_power_zero_voltage": 16,
+    "voltage_review_range": 32
+  },
+  "event_fields": {
+    "Timestamps": "Canonical timestamp",
+    "Labels": "Original label string",
+    "labels_normalized": "Whitespace-normalized label string",
+    "held_labels": "Labels associated with held channels; empty means none of those labels are held"
+  },
+  "license": "Redistribution rights not confirmed; do not publish candidate measurements yet",
+  "remarks": "Counts are download entries, not unique household identities. ILS excluded; source YAML not copied; use source inventory and filename reconciliation."
+}
