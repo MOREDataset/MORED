@@ -21,11 +21,11 @@ MORED was developed at TICLab, International University of Rabat (UIR), within t
 | WPILGT | Whole-premises and individual-load voltage and active power; appliance on/off events | 5 s | 10 premises entries; premises 9 lacks whole-premises data according to the website |
 | ILS | Current and voltage waveforms; derived current, voltage, active and reactive power; operating-state labels | 50 kHz waveforms; 4 Hz features | One combined download; the 2020 paper describes 37 classes and 52 loads |
 
-The download inventory reflects the published website, not an independently validated count of distinct households or files. Actual measurement periods, sampling intervals, gaps, timestamps, units and class counts should be verified against the files. The paper describes CSV measurements and event labels, YAML NILM metadata and TDMS for original signature recordings.
+The low-frequency WP and WPILGT release has been audited from downloaded source bytes: 65 measurement CSVs, 9 event CSVs and 25 YAML records. See the [quality assurance report](docs/quality-assurance.md) for observed sampling, coverage and channel-specific caveats. These entries are not a validated count of distinct households. ILS measurements remain unverified. The paper describes CSV measurements and event labels, YAML NILM metadata and TDMS for original signature recordings.
 
 ## Download
 
-The lists below retain the existing download destinations from the [official website](https://moredataset.github.io/MORED/). Access and file contents have not yet been independently validated. If a link fails, please [report it](https://github.com/MOREDataset/MORED/issues).
+The lists below retain the existing download destinations from the [official website](https://moredataset.github.io/MORED/). The WP/WPILGT file contents have been verified against their source checksums; ILS remains unaudited. If a link fails, please [report it](https://github.com/MOREDataset/MORED/issues).
 
 ### Whole premises and individual-load ground truth (WPILGT)
 
@@ -61,7 +61,7 @@ The lists below retain the existing download destinations from the [official web
 
 - [Combined signature data](https://uirabat-my.sharepoint.com/:f:/g/personal/aymane_ahajjam_uir_ac_ma/ErK9uq8SD11IgljlnxX61LoBVzUZwLd_lqgfWdAaCCGcCA?e=iQJZyC) (nominal sampling rates per paper: 50 kHz and 4 Hz)
 
-A machine-readable list of the published links is provided in [metadata/downloads.csv](metadata/downloads.csv).
+A machine-readable list of downloads is in [metadata/downloads.csv](metadata/downloads.csv). All 99 published WP/WPILGT files matched their source size and MD5. The [QA report](docs/quality-assurance.md) and [premises summary](metadata/qa/premises_summary.csv) cover 54,297,817 measurement rows and 5,219,784 event rows. **Important:** avoid using the ambiguous Premises 9 TV/refrigerator pair as independent ground truth, and review flagged voltage channels before use. The raw data have not been modified; ILS is outside this audit.
 
 The [historical dataset tables](docs/legacy-readme.md) are retained for reference; they are incomplete relative to the current download inventory and their units and classification require reconciliation. See the [data verification guide](docs/data-verification.md).
 

@@ -1,0 +1,82 @@
+component,entry,check,result,detail
+WP,dataset.yaml,declared_building_count,mismatch,declared=10; folders=12
+WP,dataset.yaml,declared_timezone,declared_not_independently_verified,GMT+01:00
+WP,Premises 1,meter_filename,mismatch,meter 1: Premises_1.csv
+WP,Premises 1,unreferenced_published_csv,review,APT1.csv
+WP,Premises 2,meter_filename,mismatch,meter 1: Premises_2.csv
+WP,Premises 2,unreferenced_published_csv,review,APT2.csv
+WP,Premises 3,meter_filename,mismatch,meter 1: Premises_3.csv
+WP,Premises 3,unreferenced_published_csv,review,APT3.csv
+WP,Premises 4,meter_filename,mismatch,meter 1: Premises_4.csv
+WP,Premises 4,unreferenced_published_csv,review,APT4.csv
+WP,Premises 5,meter_filename,mismatch,meter 1: Premises_5.csv
+WP,Premises 5,unreferenced_published_csv,review,APT5.csv
+WP,Premises 6,meter_filename,mismatch,meter 1: Premises_6.csv
+WP,Premises 6,unreferenced_published_csv,review,APT6.csv
+WP,Premises 7,meter_filename,mismatch,meter 1: Premises_7.csv
+WP,Premises 7,unreferenced_published_csv,review,APT7.csv
+WP,Premises 8,meter_filename,mismatch,meter 1: Premises_8.csv
+WP,Premises 8,unreferenced_published_csv,review,APT8.csv
+WP,Premises 9,meter_filename,mismatch,meter 1: Premises_9.csv
+WP,Premises 9,unreferenced_published_csv,review,APT9.csv
+WP,Premises 10,meter_filename,mismatch,meter 1: Premises_10.csv
+WP,Premises 10,unreferenced_published_csv,review,APT10.csv
+WP,Premises 11,meter_filename,mismatch,meter 1: Premises_11.csv
+WP,Premises 11,unreferenced_published_csv,review,APT11.csv
+WP,Premises 12,meter_filename,mismatch,meter 1: Premises_12.csv
+WP,Premises 12,unreferenced_published_csv,review,APT12.csv
+WPILGT,dataset.yaml,declared_building_count,mismatch,declared=6; folders=10
+WPILGT,dataset.yaml,declared_timezone,declared_not_independently_verified,GMT+01:00
+WPILGT,Premises 1,meter_filename,match,meter 1: Mains.csv
+WPILGT,Premises 1,meter_filename,match,meter 2: Blender.csv
+WPILGT,Premises 1,meter_filename,match,meter 3: Laptop_ASUS.csv
+WPILGT,Premises 1,meter_filename,match,meter 4: Laptop_MSI.csv
+WPILGT,Premises 1,meter_filename,mismatch,meter 5: Monitor.csv
+WPILGT,Premises 1,meter_filename,match,meter 6: Panini_grill.csv
+WPILGT,Premises 1,meter_filename,match,meter 7: Refrigerator.csv
+WPILGT,Premises 1,meter_filename,match,meter 8: Washing_machine.csv
+WPILGT,Premises 1,unreferenced_published_csv,review,Hair_dryer.csv
+WPILGT,Premises 1,unreferenced_published_csv,review,TV_monitor.csv
+WPILGT,Premises 2,meter_filename,match,meter 1: Mains.csv
+WPILGT,Premises 2,meter_filename,match,meter 2: Freezer.csv
+WPILGT,Premises 2,meter_filename,match,meter 3: Refrigerator.csv
+WPILGT,Premises 2,meter_filename,match,meter 4: TV.csv
+WPILGT,Premises 2,meter_filename,match,meter 5: Washing_machine.csv
+WPILGT,Premises 3,meter_filename,match,meter 1: Mains.csv
+WPILGT,Premises 3,meter_filename,match,meter 2: Refrigerator.csv
+WPILGT,Premises 3,meter_filename,mismatch,meter 3: Washing machine.csv
+WPILGT,Premises 3,unreferenced_published_csv,review,Washing_machine.csv
+WPILGT,Premises 4,meter_filename,match,meter 1: Mains.csv
+WPILGT,Premises 4,meter_filename,match,meter 2: Blender.csv
+WPILGT,Premises 4,meter_filename,match,meter 3: Refrigerator.csv
+WPILGT,Premises 4,meter_filename,match,meter 4: Washing_machine.csv
+WPILGT,Premises 4,meter_filename,match,meter 5: Water_heater.csv
+WPILGT,Premises 5,meter_filename,match,meter 1: Mains.csv
+WPILGT,Premises 5,meter_filename,match,meter 2: Hair_dryer.csv
+WPILGT,Premises 5,meter_filename,mismatch,meter 3: Hair_straightener.csv
+WPILGT,Premises 5,meter_filename,match,meter 4: Oven.csv
+WPILGT,Premises 5,meter_filename,match,meter 5: Refrigerator.csv
+WPILGT,Premises 5,meter_filename,mismatch,meter 6: TV.csv
+WPILGT,Premises 5,meter_filename,match,meter 7: Washing_machine.csv
+WPILGT,Premises 5,meter_filename,match,meter 8: Water_heater.csv
+WPILGT,Premises 5,unreferenced_published_csv,review,Hair_straightner.csv
+WPILGT,Premises 5,unreferenced_published_csv,review,TV_monitor.csv
+WPILGT,Premises 6,meter_filename,match,meter 1: Mains.csv
+WPILGT,Premises 6,meter_filename,match,meter 2: Dish_washer.csv
+WPILGT,Premises 6,meter_filename,match,meter 3: TV.csv
+WPILGT,Premises 6,meter_filename,match,meter 4: Washing_machine.csv
+WPILGT,Premises 7,building_yaml,missing,building7.yaml
+WPILGT,Premises 8,meter_filename,match,meter 1: Mains.csv
+WPILGT,Premises 8,meter_filename,match,meter 2: Refrigerator.csv
+WPILGT,Premises 8,meter_filename,match,meter 3: TV.csv
+WPILGT,Premises 9,meter_filename,match,meter 2: Refrigerator.csv
+WPILGT,Premises 9,meter_filename,match,meter 3: GarageLights.csv
+WPILGT,Premises 9,meter_filename,match,meter 4: TV.csv
+WPILGT,Premises 9,meter_filename,match,meter 5: WashingMachine.csv
+WPILGT,Premises 9,meter_filename,match,meter 6: Printer.csv
+WPILGT,Premises 10,meter_filename,match,meter 1: Mains.csv
+WPILGT,Premises 10,meter_filename,match,meter 2: Refrigerator.csv
+WPILGT,Premises 10,meter_filename,match,meter 3: Freezer.csv
+WPILGT,Premises 10,meter_filename,match,meter 4: TV.csv
+WPILGT,Premises 10,meter_filename,match,meter 5: Washing_machine.csv
+WPILGT,Premises 10,meter_filename,match,meter 6: Water_heater.csv

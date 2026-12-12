@@ -2,6 +2,8 @@
 
 Sources: [current dataset website](https://moredataset.github.io/MORED/), [2020 methodology paper](https://doi.org/10.3390/en13246737), [historical repository documentation](legacy-readme.md).
 
+See the completed [WP/WPILGT structural and measurement QA](quality-assurance.md) for 99 checksum-matched files, 59.5 million CSV rows and specific remaining concerns. ILS, independent calibration, release rights and cross-component identity mapping remain outside that verification.
+
 The link inventory records 10 WPILGT premises entries, 12 WP premises entries, two metadata locations and one ILS location. It does not establish file-level availability or a count of unique households.
 
 ## Reconcile the data
