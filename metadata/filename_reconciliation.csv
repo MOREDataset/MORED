@@ -1,0 +1,19 @@
+component,entry,legacy_reference,published_path,status,note
+WP,Premises 1,Premises_1.csv,WP/Premises 1/APT1.csv,confirmed inventory naming discrepancy,Declared building number matches published folder/filename; update references only.
+WP,Premises 2,Premises_2.csv,WP/Premises 2/APT2.csv,confirmed inventory naming discrepancy,Declared building number matches published folder/filename; update references only.
+WP,Premises 3,Premises_3.csv,WP/Premises 3/APT3.csv,confirmed inventory naming discrepancy,Declared building number matches published folder/filename; update references only.
+WP,Premises 4,Premises_4.csv,WP/Premises 4/APT4.csv,confirmed inventory naming discrepancy,Declared building number matches published folder/filename; update references only.
+WP,Premises 5,Premises_5.csv,WP/Premises 5/APT5.csv,confirmed inventory naming discrepancy,Declared building number matches published folder/filename; update references only.
+WP,Premises 6,Premises_6.csv,WP/Premises 6/APT6.csv,confirmed inventory naming discrepancy,Declared building number matches published folder/filename; update references only.
+WP,Premises 7,Premises_7.csv,WP/Premises 7/APT7.csv,confirmed inventory naming discrepancy,Declared building number matches published folder/filename; update references only.
+WP,Premises 8,Premises_8.csv,WP/Premises 8/APT8.csv,confirmed inventory naming discrepancy,Declared building number matches published folder/filename; update references only.
+WP,Premises 9,Premises_9.csv,WP/Premises 9/APT9.csv,confirmed inventory naming discrepancy,Declared building number matches published folder/filename; update references only.
+WP,Premises 10,Premises_10.csv,WP/Premises 10/APT10.csv,confirmed inventory naming discrepancy,Declared building number matches published folder/filename; update references only.
+WP,Premises 11,Premises_11.csv,WP/Premises 11/APT11.csv,confirmed inventory naming discrepancy,Declared building number matches published folder/filename; update references only.
+WP,Premises 12,Premises_12.csv,WP/Premises 12/APT12.csv,confirmed inventory naming discrepancy,Declared building number matches published folder/filename; update references only.
+WPILGT,Premises 1,Monitor.csv,WPILGT/Premises 1/TV_monitor.csv,proposed mapping; owner confirmation required,Filename similarity and same premises; meter identity cannot be independently confirmed.
+WPILGT,Premises 3,Washing machine.csv,WPILGT/Premises 3/Washing_machine.csv,proposed mapping; owner confirmation required,Filename similarity and same premises; meter identity cannot be independently confirmed.
+WPILGT,Premises 5,Hair_straightener.csv,WPILGT/Premises 5/Hair_straightner.csv,proposed mapping; owner confirmation required,Filename similarity and same premises; meter identity cannot be independently confirmed.
+WPILGT,Premises 5,TV.csv,WPILGT/Premises 5/TV_monitor.csv,proposed mapping; owner confirmation required,Filename similarity and same premises; meter identity cannot be independently confirmed.
+WPILGT,Premises 1,no matching meter reference,WPILGT/Premises 1/Hair_dryer.csv,unresolved,Confirm physical meter ID and metadata; do not invent identifier.
+WPILGT,Premises 7,building7.yaml absent,,unresolved,Recover metadata or document as missing; do not infer household details.
