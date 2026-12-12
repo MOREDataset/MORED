@@ -25,7 +25,13 @@ The low-frequency WP and WPILGT release has been audited from downloaded source 
 
 ## MORED v2.0 curated low-frequency release
 
-The project owner authorized the curated v2.0 release under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The validated release packages are prepared for archival deposit; **a public archive DOI/download is not yet available**. Until then, build locally from the historical sources using the [reproducible guide](docs/curated-candidate.md).
+The project owner authorized the curated v2.0 release under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). **Published 12 December 2026:** [Zenodo record](https://zenodo.org/records/25136506) · [Version DOI: 10.5281/zenodo.25136506](https://doi.org/10.5281/zenodo.25136506). Download the conservative core first; add the voltage extension only if required for exploratory analysis. The [reproducible guide](docs/curated-candidate.md) remains available.
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25136506.svg)](https://doi.org/10.5281/zenodo.25136506)
+
+- [MORED-v2.0-core.zip (309.6 MB)](https://zenodo.org/records/25136506/files/MORED-v2.0-core.zip?download=1)
+- [MORED-v2.0-voltage-extension.zip (65.6 MB)](https://zenodo.org/records/25136506/files/MORED-v2.0-voltage-extension.zip?download=1)
+- [SHA256SUMS.txt](https://zenodo.org/records/25136506/files/SHA256SUMS.txt?download=1)
 
 | Package | Scope | Rows |
 | --- | --- | ---: |
@@ -72,7 +78,7 @@ The lists below retain the existing download destinations from the [official web
 
 - [Combined signature data](https://uirabat-my.sharepoint.com/:f:/g/personal/aymane_ahajjam_uir_ac_ma/ErK9uq8SD11IgljlnxX61LoBVzUZwLd_lqgfWdAaCCGcCA?e=iQJZyC) (nominal sampling rates per paper: 50 kHz and 4 Hz)
 
-A machine-readable list of downloads is in [metadata/downloads.csv](metadata/downloads.csv). All 99 published WP/WPILGT files matched their source size and MD5. The [QA report](docs/quality-assurance.md) and [premises summary](metadata/qa/premises_summary.csv) cover 54,297,817 measurement rows and 5,219,784 event rows. **Important:** avoid using the ambiguous Premises 9 TV/refrigerator pair as independent ground truth, and review flagged voltage channels before use. The raw data have not been modified; ILS is outside this audit. Consult the [research-use guide](docs/research-use.md) and the [channel-use manifest](metadata/channel_usage.csv) for provisional voltage, power and NILM suitability before selecting training or evaluation data. A [revised curated candidate](docs/curated-candidate.md) and [emonPi-aware voltage recovery extension](docs/voltage-recovery.md) have been built and independently validated. WP APT10 is an exact subset of APT12; do not use both as independent data. P1 washing-machine nominal 230 V suggests power-mode uncertainty. The curated packages are prepared; archival deposit is pending.
+A machine-readable list of downloads is in [metadata/downloads.csv](metadata/downloads.csv). All 99 published WP/WPILGT files matched their source size and MD5. The [QA report](docs/quality-assurance.md) and [premises summary](metadata/qa/premises_summary.csv) cover 54,297,817 measurement rows and 5,219,784 event rows. **Important:** avoid using the ambiguous Premises 9 TV/refrigerator pair as independent ground truth, and review flagged voltage channels before use. The raw data have not been modified; ILS is outside this audit. Consult the [research-use guide](docs/research-use.md) and the [channel-use manifest](metadata/channel_usage.csv) for provisional voltage, power and NILM suitability before selecting training or evaluation data. A [revised curated candidate](docs/curated-candidate.md) and [emonPi-aware voltage recovery extension](docs/voltage-recovery.md) have been built and independently validated. WP APT10 is an exact subset of APT12; do not use both as independent data. P1 washing-machine nominal 230 V suggests power-mode uncertainty. The curated packages are [publicly archived on Zenodo](https://doi.org/10.5281/zenodo.25136506).
 
 The [historical dataset tables](docs/legacy-readme.md) are retained for reference; they are incomplete relative to the current download inventory and their units and classification require reconciliation. See the [data verification guide](docs/data-verification.md).
 
@@ -110,7 +116,11 @@ Ahajjam, M. A., Bonilla Licea, D., Essayeh, C., Ghogho, M., & Kobbane, A. (2020)
 }
 ```
 
-The DOI is for the associated article, not an independently archived dataset version. Record download dates and checksums until the version-specific data DOI is issued. Cite the dataset DOI in addition to the paper once available.
+**Please cite the journal paper above in all work using MORED.** For results based on the curated v2.0 dataset, also cite the version-specific archived data:
+
+Ahajjam, M. A., Bonilla Licea, D., Essayeh, C., Ghogho, M., & Kobbane, A. (2026). *MORED v2.0: Moroccan Buildings' Electricity Consumption Dataset (Curated Low-Frequency Measurements)* (Version 2.0) [Dataset]. Zenodo. [doi:10.5281/zenodo.25136506](https://doi.org/10.5281/zenodo.25136506).
+
+The journal DOI identifies the scientific publication; the version DOI identifies the exact dataset files. For all versions use [10.5281/zenodo.25136505](https://doi.org/10.5281/zenodo.25136505); for reproducibility cite the version actually used.
 
 ## Licensing and responsible use
 

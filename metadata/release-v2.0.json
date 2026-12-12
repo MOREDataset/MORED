@@ -1,7 +1,7 @@
 {
   "title": "MORED v2.0: Moroccan Buildings’ Electricity Consumption Dataset (Curated Low-Frequency Measurements)",
   "version": "2.0",
-  "status": "archive_prepared_not_published",
+  "status": "published",
   "prepared_date": "2026-12-12",
   "resource_type": "dataset",
   "creators": [
@@ -18,21 +18,25 @@
   "source_period": "2020-04-18/2021-09-18 (low-frequency source date labels; timezone unverified)",
   "related_article_doi": "10.3390/en13246737",
   "source_repository": "https://github.com/MOREDataset/MORED/commit/39402672680efb8ce812534ef560dfca32eb8716",
-  "dataset_doi": null,
+  "dataset_doi": "10.5281/zenodo.25136506",
   "archives": [
     {
       "filename": "MORED-v2.0-core.zip",
       "measurement_rows": 44778252,
       "event_rows": 5219784,
       "sha256": "8be5a7cf30c64d49a4bad28757c4a7d074ec18ef73cc5713a91b55313d7fed8c",
-      "bytes": 309553065
+      "bytes": 309553065,
+      "download_url": "https://zenodo.org/records/25136506/files/MORED-v2.0-core.zip?download=1",
+      "md5": "a1dff1726921c60e784078321b1a149f"
     },
     {
       "filename": "MORED-v2.0-voltage-extension.zip",
       "additional_measurement_rows": 7714866,
       "overlay_rows": 8832,
       "sha256": "38e46d0f8ecd20f90b4a5739d285b50f29da9a33e73208a3b1bc51b3774e538a",
-      "bytes": 65569154
+      "bytes": 65569154,
+      "download_url": "https://zenodo.org/records/25136506/files/MORED-v2.0-voltage-extension.zip?download=1",
+      "md5": "170d34e0a4b3d63f811277a2686ef0ff"
     }
   ],
   "excluded": "ILS; ambiguous duplicate P9 pair and APT10",
@@ -49,5 +53,9 @@
     "electricity demand",
     "appliance-level electricity data",
     "Africa"
-  ]
+  ],
+  "publication_date": "2026-12-12",
+  "concept_doi": "10.5281/zenodo.25136505",
+  "archive_url": "https://zenodo.org/records/25136506",
+  "checksum_manifest_url": "https://zenodo.org/records/25136506/files/SHA256SUMS.txt?download=1"
 }

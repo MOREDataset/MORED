@@ -1,12 +1,16 @@
 # MORED v2.0 — curated low-frequency dataset
 
-Release packages prepared 2026-12-12; publication date and dataset DOI are pending. No data archive is hosted in this GitHub repository.
+Publicly released on Zenodo on 2026-12-12: [10.5281/zenodo.25136506](https://doi.org/10.5281/zenodo.25136506). No data archive is hosted in this GitHub repository.
+
+- [Core](https://zenodo.org/records/25136506/files/MORED-v2.0-core.zip?download=1)
+- [Voltage extension](https://zenodo.org/records/25136506/files/MORED-v2.0-voltage-extension.zip?download=1)
+- [SHA-256 checksums](https://zenodo.org/records/25136506/files/SHA256SUMS.txt?download=1)
 
 ## Attribution and data rights
 
 MORED: A Moroccan Buildings’ Electricity Consumption Dataset. Creators credited in the associated paper: Mohamed Aymane Ahajjam, Daniel Bonilla Licea, Chaimaa Essayeh, Mounir Ghogho and Abdellatif Kobbane. TICLab, International University of Rabat; PVBuild project. The dataset owner confirmed permission for the curated release and selected [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) for the curated v2.0 data. Attribute the dataset and indicate modifications on reuse. This notice does not change the rights of the historical downloads, article, third-party assets, or repository code. Respect participant privacy; do not attempt re-identification.
 
-Cite the eventual version-specific dataset DOI and the methodological paper: Ahajjam et al. (2020), *Energies* 13(24), 6737, https://doi.org/10.3390/en13246737. The article DOI is not the dataset DOI.
+Please cite the methodological paper whenever using MORED: Ahajjam et al. (2020), *Energies* 13(24), 6737, https://doi.org/10.3390/en13246737. For research using v2.0, also cite [the version-specific dataset DOI](https://doi.org/10.5281/zenodo.25136506); the [all-versions DOI](https://doi.org/10.5281/zenodo.25136505) points to the latest version. The article DOI is not the dataset DOI.
 
 ## Contents and limitations
 
@@ -26,4 +30,4 @@ Repository snapshot for this build: https://github.com/MOREDataset/MORED/commit/
 | MORED-v2.0-core.zip | 309553065 | `8be5a7cf30c64d49a4bad28757c4a7d074ec18ef73cc5713a91b55313d7fed8c` |
 | MORED-v2.0-voltage-extension.zip | 65569154 | `38e46d0f8ecd20f90b4a5739d285b50f29da9a33e73208a3b1bc51b3774e538a` |
 
-Verify downloaded archives with `sha256sum -c SHA256SUMS.txt` (or equivalent). Both archives passed ZIP CRC verification. The file hashes identify the exact prepared archives, not a published DOI.
+Verify downloaded archives with `sha256sum -c SHA256SUMS.txt` (or equivalent). Both archives passed ZIP CRC verification. The file hashes identify the exact published archives. All three Zenodo MD5 values were compared against the matching local files before publication.

@@ -1,7 +1,11 @@
 cff-version: 1.2.0
-message: "If you use MORED, please cite the associated publication."
-title: "MORED: A Moroccan Buildings' Electricity Consumption Dataset"
+message: "Please cite the original 2020 journal article whenever using MORED; also cite the archived dataset DOI when using curated v2.0."
+title: "MORED v2.0: Moroccan Buildings' Electricity Consumption Dataset (Curated Low-Frequency Measurements)"
 type: dataset
+version: "2.0"
+date-released: 2026-12-12
+doi: "10.5281/zenodo.25136506"
+license: CC-BY-4.0
 authors:
   - family-names: Ahajjam
     given-names: Mohamed Aymane
@@ -13,7 +17,7 @@ authors:
     given-names: Mounir
   - family-names: Kobbane
     given-names: Abdellatif
-url: "https://moredataset.github.io/MORED/"
+url: "https://zenodo.org/records/25136506"
 repository-code: "https://github.com/MOREDataset/MORED"
 preferred-citation:
   type: article
