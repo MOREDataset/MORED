@@ -1,57 +1,64 @@
-# MORED quality assurance
+# MORED low-frequency data quality audit
 
-## Audit status (2026-12-11)
+## Scope and provenance (2026-12-12)
 
-The [download inventory](../metadata/downloads.csv) lists 25 locations: 12 WP series, 10 WPILGT premises folders, 2 metadata folders, and 1 ILS folder. A location is not a verified file and the premises identifiers need reconciliation across components.
+The complete published Google Drive WP and WPILGT inventory was downloaded through the Drive connector; all 99 original files matched their previously recorded byte counts and MD5 checksums (1,841,461,818 bytes). The [file inventory](../metadata/file_inventory.csv) identifies each source. ILS remains outside this audit; the paper describes 50 kHz waveforms and 4 Hz features, not independently verified here. No original files, labels, or permissions were changed. The two components' premises identifiers do not establish a count of unique households.
 
-All 99 file metadata records in the published Google Drive WP and WPILGT folders were inspected on 2026-12-11. The [file inventory](../metadata/file_inventory.csv) records source sizes and provider-reported MD5 values; none of these values has been independently recalculated from downloaded bytes.
+| Component | Measurement CSVs | Measurement rows | Event CSVs | Event rows | YAML |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| WP | 12 | 10,125,260 | 0 | 0 | 14 |
+| WPILGT | 53 | 44,172,557 | 9 | 5,219,784 | 11 |
+| Total | 65 | 54,297,817 | 9 | 5,219,784 | 25 |
 
-- WP: 12 CSV series (319,870,168 bytes) and 14 YAML files.
-- WPILGT: 62 CSVs (1,521,575,042 bytes), comprising 9 mains, 44 appliance and 9 event files; 11 YAML files.
-- Total: 99 files, 1,841,461,818 bytes; all source metadata accessible.
-- Critical: Premises 9 TV.csv and Refrigerator.csv both have size 6,707,937 bytes and the same Drive-reported MD5 (fb0938de2d720f17c4c727957de2519e). Verify against original acquisition files before deciding which label or recording is wrong.
-- Premises 7 lacks Events.csv and building7.yaml; the folder has four appliance CSVs and Mains.csv.
-- Premises 9 lacks Mains.csv, consistent with the documented limitation.
-- WP APT10.csv and APT12.csv have an anyone/commenter permission; all other 97 files have anyone/reader permissions. No permissions were changed.
-- ILS is linked separately on SharePoint; it was not inventoried in this Drive audit.
+All 74 CSVs were read and all 25 YAMLs parsed. All 59,517,601 CSV timestamps parsed using the two observed formats; no backward steps or conflicting duplicate measurement timestamps were detected. This is structural and empirical QA, not independent certification of sensor calibration, label truth, complete planned deployment coverage, or redistribution rights.
 
-The publicly visible preview of [WP/APT1.csv](https://drive.google.com/file/d/1V9t0CF1re0DFHXqDDa9hba87DNaB3Nvm/view) showed columns `timestamp`, `Vrms`, and `real_power`, date-time strings in day/month/year order and a 10-second interval in the visible excerpt. Complete raw-file transfer to the analysis workspace was blocked despite Drive metadata access. Full file bytes, complete coverage, timezone, measurement units, and all other file schemas remain unverified. No raw files were changed.
+## Key findings and interpretation
 
-## Automated low-frequency CSV audit
+| Priority | Evidence | Recommended treatment |
+| --- | --- | --- |
+| High | WPILGT Premises 9 TV.csv and Refrigerator.csv are byte-for-byte identical (232,401 rows each, 6,707,937 bytes each; MD5 fb0938de2d720f17c4c727957de2519e). | Treat both as ambiguous appliance ground truth until original acquisition files identify the correct channel. Do not train/evaluate on both. |
+| High | Vrms equals real_power exactly in 1,249,758/1,261,765 (99.05%) WPILGT P3 Mains rows, 914,959/924,050 (99.02%) P7 Refrigerator rows, and 1,146,763/1,160,482 (98.82%) P10 Refrigerator rows. | Strong evidence of corrupted/duplicated voltage columns; do not use these voltage channels for voltage research. Verify which column is correct against the original data; do not infer a corrected voltage. |
+| High | WPILGT P8 TV has zero Vrms in all 1,583,347 rows, while active power is positive in all; P3 Refrigerator has 891,957 zero-voltage rows (891,956 with positive power). | Flag voltage as suspect; independent verification is required before using active power for quantitative purposes. |
+| High | WP APT6 has 2,056 negative Vrms and 1,036 negative active-power values; minimum reported Vrms is -533.07585. WP APT9 has 8,833 non-finite/missing Vrms and 9,071 non-finite/missing active-power values. | Mask invalid values in a separate derived product only, retain raw records, inspect original instruments. Negative active power is a review flag rather than automatic rejection. |
+| Medium | WPILGT P4 Mains and WP APT7 have 598,607 and 128,405 respectively positive Vrms readings outside the diagnostic 180–260 V range. | Review voltage measurement or processing. This range is an explicitly chosen screening heuristic, not an instrument limit or regulatory claim. |
+| Medium | WP APT8 repeats 60 exactly identical rows; no conflicting timestamps. | Deduplicate exact rows only in derived data; preserve source. |
+| Medium | WPILGT P10 TV uses DD-Mon-YYYY HH:MM:SS.sss (all 542,591 rows), unlike DD/MM/YYYY HH:MM:SS elsewhere. | Support the explicit alternate format; no source timestamp changes. |
+| Medium | WP dataset.yaml declares 10 buildings, but 12 premise folders exist; WPILGT declares 6, but 10 exist. All 12 WP building YAMLs reference Premises_N.csv instead of published APTN.csv. WPILGT has 4 filename mismatches and P1 Hair_dryer.csv lacks a matching meter filename. | Update a versioned metadata copy or manifest after mapping review; do not overwrite original metadata. |
+| Medium | WPILGT P7 lacks Events.csv and building7.yaml, despite five measurement CSVs. P9 has no Mains.csv, consistent with source metadata. | Do not treat P7 as labeled event ground truth; do not use P9 for aggregate-to-appliance disaggregation. |
 
-Download the original files to an input directory, preserving component/premises paths. Run:
+Across the measurement CSVs, 7 WP and 49 WPILGT series have a modal 5 s interval; 5 WP and 4 WPILGT series have a modal 10 s interval. The four WPILGT 10 s files are P4 Blender, P6 Dish_washer, P8 Refrigerator and P9 GarageLights. All unique measurement timestamps lie on their file's observed modal grid. Within each file's first-to-last observed timestamp, grid coverage is 94.96–99.99% (WP) and 74.11–99.30% (WPILGT); 20 of 65 measurement files have coverage below 95%. Lowest coverage is P10 Washing_machine (74.11%); longest adjacent gap is P2 Mains (763,515 seconds, about 8.84 days). Coverage does not include unrecorded periods before or after the observed span.
 
+WP dates span 2020-04-18 to 2021-09-18; WPILGT measurements span 2020-05-31 to 2021-07-09. Both dataset YAML files declare GMT+01:00, but clock basis and DST handling could not be independently confirmed. Analysis preserves naive timestamps. The [methodology paper](https://doi.org/10.3390/en13246737) is the reference for measurement semantics.
+
+## Ground-truth alignment
+
+All nine event files have columns Timestamps and Labels; event strings may contain multiple whitespace-separated appliance names. All 5,219,784 event rows have valid timestamps, nonblank labels and no exact duplicates. Normalization of repeated whitespace affects 224,053 rows. Across 40 premises/label pairs, all 6,192,100 appliance label occurrences (one row can contain multiple labels) match a measurement timestamp in the corresponding appliance file. This confirms referential alignment, not physical on/off correctness.
+
+The [mains alignment table](../metadata/qa/mains_alignment.csv) gives exact intersection counts of unique appliance and mains timestamps; some channels have materially different durations or gaps (e.g., P4 Washing_machine: 77.72% of appliance timestamps present in mains). Join using timestamps, never row position. Unmonitored loads mean mains need not equal the sum of the measured appliances; no residual or energy reconciliation was performed.
+
+## Reproduce
+
+Download the sources using the inventory and arrange paths as `WP/Premises 1/APT1.csv`, `WPILGT/Premises 1/Mains.csv`, and `WP/Metadata/dataset.yaml` (analogous paths for other files). The input is read-only. Use Python 3.12 with pandas 2.2.3, NumPy and PyYAML 6.0.3. Write output outside the raw directory.
+
+```sh
+python -m pip install pandas numpy pyyaml
+python scripts/audit_wp_wpilgt.py /path/to/data --inventory metadata/file_inventory.csv --output /path/to/qa
+python scripts/audit_metadata.py /path/to/data /path/to/qa/metadata_consistency.csv
+python scripts/summarize_qa.py /path/to/qa
+python scripts/audit_voltage_review.py /path/to/data /path/to/qa
 ```
-python scripts/qa_timeseries.py /path/to/data --spec metadata/qa_profiles.json --output /path/outside/data/qa_report.json
-python -m unittest discover -s scripts -p "test_qa_timeseries.py" -v
-```
 
-The included profile applies only to WP/APT1.csv and is based on its observed preview; verify the entire file and metadata before extending that profile. Add an explicit profile for each verified schema and sampling period. All input files are inventoried with size and SHA-256; non-CSV files, unmatched files, and ambiguous profile matches are marked not_assessed. The output must be outside the data directory.
+The earlier [explicit-profile QA tool](../scripts/qa_timeseries.py) is available for custom checks; its original profile only covers WP/APT1.
 
-| Check | Interpretation |
+| Evidence | Description |
 | --- | --- |
-| CSV structure and headers | Flag malformed or unreadable rows, absent required columns, duplicate headers. |
-| Timestamp validity and ordering | Count invalid, repeated and backward timestamps without sorting the original files. |
-| Sampling interval | Compare actual adjacent unique timestamp intervals to the specified nominal grid. |
-| Coverage | Count distinct timestamps within the first-to-last observed span only. If any timestamp is off-grid, the exact-grid coverage is withheld; do not treat the observed span as the planned monitoring period. |
-| Numeric fields | Count blanks, invalid/non-finite numeric values, negatives and configured review-range exceedances; summarize min/max. |
-| Physical plausibility | Negative RMS voltage is flagged for review. Do not impose universal power maxima, reject negative active power without context, or remove genuine appliance transients. |
-| Status | Checks_passed means only the implemented checks passed, not that a file is certified complete or scientifically valid. |
+| [file_qa.csv](../metadata/qa/file_qa.csv) | File checksums, schemas, rows, gap and voltage/power diagnostics. |
+| [premises_summary.csv](../metadata/qa/premises_summary.csv) | Published premises-level coverage and sample interval summary. |
+| [mains_alignment.csv](../metadata/qa/mains_alignment.csv) | Exact timestamp intersection, per appliance. |
+| [event_label_alignment.csv](../metadata/qa/event_label_alignment.csv) | Per-label occurrence and timestamp matching counts. |
+| [yaml_qa.csv](../metadata/qa/yaml_qa.csv) | YAML parse and top-level keys. |
+| [metadata_consistency.csv](../metadata/qa/metadata_consistency.csv) | Declared counts and filename checks; folder/case spelling is not tested. |
+| [voltage_review.csv](../metadata/qa/voltage_review.csv) | Targeted numerical equality check on channels with identified voltage anomalies. |
+| [QA summary notebook](../notebooks/qa_summary.ipynb) | Inspect aggregate outputs without raw files. |
 
-Raw values are preserved. No interpolation, deduplication, unit conversion, timezone assignment or correction is automatic. Keep raw and any later derived QA products separate.
-
-## Component-specific checks requiring verified schemas
-
-The [methodology paper](https://doi.org/10.3390/en13246737), Sections 3–4, reports 5/10 s WP, 5 s appliance ground truth, and ILS waveforms at 50 kHz with features at 4 Hz. These rates are reference expectations, not measured results for the current files.
-
-| Component | Additional required audit |
-| --- | --- |
-| WP | Verify voltage and active-power units, meter-specific operating ranges, loss-of-power periods, persistent values, sampling discontinuities and clock changes. Derive energy only over valid documented intervals. |
-| WPILGT | Establish meter-to-appliance mapping, co-coverage, timing alignment and aggregate-minus-submeter residuals. Missing unmonitored loads mean the aggregate is not expected to equal the sum. Flag sustained negative residuals for review only after unit and meter alignment. |
-| ILS | Inventory physical appliance instances, classes, takes, waveform and feature pairs. Verify TDMS channel metadata, sample counts and time increments; check waveform clipping only against known acquisition limits. For paired compatible windows compare RMS voltage/current and power derived from waveforms with the recorded features, accounting for phase and window definitions. |
-| Events | Verify event timestamps and clock basis, equipment or take identifiers, state vocabulary, duplicate/conflicting labels, sequence consistency, and whether labeled events align with observed state transitions. The paper describes threshold-derived on/off labels for WPILGT; an abrupt change alone is not an error. |
-| YAML | Parse safely, check documented NILM schema, unique identifiers, channel references, units, sampling periods and consistency with the measurement files. |
-
-## Release gate
-
-Do not claim complete QA until every download is resolved, every file inventoried, every known series has a verified profile, event and metadata links have been checked, and ILS waveforms/feature records are assessed. Retain QA count summaries, rule versions, file checksums and an issues register. Report coverage by premises and component; publish only privacy-reviewed aggregate QA results. Consult rights holders before publishing any corrected or mirrored files.
+No automatic cleaning, deduplication, gap filling, timezone conversion, or voltage reconstruction was applied. A future curated product should be separately versioned with per-channel quality flags and documented exclusions, after consultation with the original data owners. ILS is maintained as an independent high-frequency resource; it is not included in the verified counts.

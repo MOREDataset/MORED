@@ -1,0 +1,10 @@
+component,entry,filename,rows,finite_pairs,voltage_equals_power_rows,voltage_equals_power_pct
+WPILGT,Premises 3,Refrigerator.csv,1191392,1191392,7,0.00059
+WPILGT,Premises 3,Mains.csv,1261765,1261765,1249758,99.0484
+WPILGT,Premises 4,Mains.csv,938827,938827,24,0.00256
+WPILGT,Premises 7,Refrigerator.csv,924050,924050,914959,99.01618
+WPILGT,Premises 8,TV.csv,1583347,1583347,0,0.0
+WPILGT,Premises 10,Refrigerator.csv,1160482,1160482,1146763,98.81782
+WP,Premises 6,APT6.csv,1346393,1346393,16,0.00119
+WP,Premises 7,APT7.csv,231903,231903,5,0.00216
+WP,Premises 9,APT9.csv,1568965,1551061,45,0.00287
