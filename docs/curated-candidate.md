@@ -52,7 +52,7 @@ The output includes `processing_log.csv`, `channel_usage.csv`, `build_metadata.j
 
 ## Release status
 
-This is a local candidate, not a published MORED v2.0 release. The repository includes only scripts, aggregate validation artifacts and documentation, not a redistributed copy of the household time-series. Confirm participant-consent and data/asset redistribution permissions and a dataset license with the rights holders before publishing a new version or DOI. The article's DOI ([10.3390/en13246737](https://doi.org/10.3390/en13246737)) is not a dataset DOI.
+This is a local candidate, not a published MORED v2.0 release. The repository includes only scripts, aggregate validation artifacts and documentation, not a redistributed copy of the household time-series. The owner subsequently confirmed release permission and selected CC BY 4.0 for the curated data. See [release information](release-v2.0.md); archival deposit is pending. Build snapshots preserve historical preauthorization status. The article's DOI ([10.3390/en13246737](https://doi.org/10.3390/en13246737)) is not a dataset DOI.
 
 ## Verified candidate build (2026-12-12)
 

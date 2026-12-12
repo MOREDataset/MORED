@@ -1,0 +1,2 @@
+8be5a7cf30c64d49a4bad28757c4a7d074ec18ef73cc5713a91b55313d7fed8c  MORED-v2.0-core.zip
+38e46d0f8ecd20f90b4a5739d285b50f29da9a33e73208a3b1bc51b3774e538a  MORED-v2.0-voltage-extension.zip

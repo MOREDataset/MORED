@@ -6,7 +6,7 @@
   "@type": "Dataset",
   "name": "MORED: A Moroccan Buildings’ Electricity Consumption Dataset",
   "alternateName": "MORED",
-  "description": "Measured electricity consumption data from Moroccan premises, including whole-premises time series, appliance-level ground-truth measurements and labeled individual-load electrical signatures for energy disaggregation, appliance recognition and energy analytics.",
+  "description": "Measured electricity consumption data from Moroccan premises, including whole-premises time series, appliance-level ground-truth measurements and labeled individual-load electrical signatures for energy disaggregation, appliance recognition and energy analytics. The WP and WPILGT source files have been audited (54,297,817 measurement rows and 5,219,784 event rows); a curated low-frequency v2.0 archive is prepared separately. ILS remains unaudited.",
   "url": "https://moredataset.github.io/MORED/",
   "sameAs": "https://github.com/MOREDataset/MORED",
   "creator": [
@@ -43,9 +43,37 @@
     "appliance recognition",
     "load forecasting",
     "smart meters",
-    "Morocco"
+    "Morocco",
+    "time series",
+    "electricity demand",
+    "appliance-level electricity data",
+    "Africa"
   ],
-  "citation": {"@type":"ScholarlyArticle","name":"MORED: A Moroccan Buildings’ Electricity Consumption Dataset","identifier":"https://doi.org/10.3390/en13246737","url":"https://doi.org/10.3390/en13246737"}
+  "citation": {
+    "@type": "ScholarlyArticle",
+    "name": "MORED: A Moroccan Buildings’ Electricity Consumption Dataset",
+    "identifier": "https://doi.org/10.3390/en13246737",
+    "url": "https://doi.org/10.3390/en13246737"
+  },
+  "dateModified": "2026-12-12",
+  "inLanguage": "en",
+  "variableMeasured": [
+    {
+      "@type": "PropertyValue",
+      "name": "RMS voltage as reported",
+      "unitText": "V"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Active power as reported",
+      "unitText": "W"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "Appliance event labels"
+    }
+  ],
+  "measurementTechnique": "Low-frequency emonPi acquisition as described in the 2020 paper; 5 s and 10 s sampling observed in WP/WPILGT; separate ILS waveforms and features are described in the paper."
 }
 </script>
 {% endif %}
